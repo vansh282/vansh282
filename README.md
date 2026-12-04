@@ -11,7 +11,7 @@ I'm a Computer Science student interested in software development and emerging t
 
 ## Technical Skills
 
-- **Programming:** Python
+- **Programming:** Python , Shell Scripting
 - **Operating Systems:** Linux, Ubuntu
 - **Version Control:** Git, GitHub
 - **Other Interests:** Web Development, UI/UX, AI/ML
